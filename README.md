@@ -8,10 +8,6 @@ Usefull resources for sw dev newbies
 
 - [https://www.docker.com/101-tutorial/](https://www.docker.com/101-tutorial/)
 
-- [This Photo](https://peterpappas.com/2008/08/start-your-new-school-year-with-rigor-and-relevance.html)
-
-- [CC BY-NC](https://creativecommons.org/licenses/by-nc/3.0/)
-
 ## Nützliche Links
 
 ### Challenges + Coding Dojos
