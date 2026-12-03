@@ -32,7 +32,7 @@ Usefull resources for sw dev newbies
 
 # EUV-Lithografie
 
-- [Zeiss: Die deutsche Firma, von der sie Welt abhängt (youtube)](https://youtu.be/qb4OZfeCHIU?is=DohBDjdti2-BKS2D)
+- [Zeiss: Die deutsche Firma, von der die Welt abhängt (youtube)](https://youtu.be/qb4OZfeCHIU?is=DohBDjdti2-BKS2D)
 
 - [*Heise Bitrauschen* - EUV-Lithografie: Die Riesenmaschine | Bit-Rauschen 2022/14](https://bit-rauschen.podigee.io/40-euv-lithografie-die-riesenmaschine-bit-rauschen-202214#t=756)
 
